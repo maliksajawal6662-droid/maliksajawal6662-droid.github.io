@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maliksajawal6662-droid.github.io/sitemap.xml
